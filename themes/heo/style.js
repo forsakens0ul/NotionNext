@@ -120,9 +120,22 @@ const Style = () => {
       }
 
       ::-webkit-scrollbar-thumb {
-        background: rgba(60, 60, 67, 0.4);
+        background: rgba(79, 101, 240, 0.35);
         border-radius: 8px;
         cursor: pointer;
+      }
+
+      ::-webkit-scrollbar-thumb:hover {
+        background: rgba(79, 101, 240, 0.65);
+      }
+
+      #theme-heo ::selection {
+        background: rgba(79, 101, 240, 0.2);
+        color: inherit;
+      }
+
+      #theme-heo .wow.fadeInUp {
+        transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.2s ease;
       }
 
       ::-webkit-scrollbar {

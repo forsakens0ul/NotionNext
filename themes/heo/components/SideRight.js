@@ -36,6 +36,19 @@ export default function SideRight(props) {
     <div id='sideRight' className='hidden xl:block w-72 space-y-4 h-full'>
       <InfoCard {...props} className='w-72 wow fadeInUp' />
 
+      {/* Steam 个人资料卡 */}
+      <div
+        className={
+          'border wow fadeInUp hover:border-[var(--heo-color-border)] dark:hover:border-[var(--heo-color-border-dark)] transition-all duration-300 hover:-translate-y-0.5 hover:shadow-md dark:border-gray-700 dark:bg-[var(--heo-color-card-dark)] dark:text-white rounded-xl p-3 bg-[var(--heo-color-card)] shadow-sm'
+        }>
+        <img
+          src='https://card.yuy1n.io/card/76561198314348996/dark,en,badge,group'
+          alt='Steam Profile Card'
+          loading='lazy'
+          className='w-full rounded-lg block'
+        />
+      </div>
+
       <div className='sticky top-20 space-y-4'>
         {/* 文章页显示目录（上锁文章不显示） */}
         {!lock && post && post.toc && post.toc.length > 0 && (

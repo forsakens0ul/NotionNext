@@ -75,7 +75,9 @@ const normalizeThemeName = themeValue => {
   if (!themeValue || typeof themeValue !== 'string') return BLOG.THEME
   const firstTheme = themeValue.split(',')[0].trim()
   if (!firstTheme) return BLOG.THEME
-  return THEMES.includes(firstTheme) ? firstTheme : BLOG.THEME
+  if (THEMES.includes(firstTheme)) return firstTheme
+  const lower = firstTheme.toLowerCase()
+  return THEMES.includes(lower) ? lower : BLOG.THEME
 }
 
 const getFallbackThemeName = themeName => {
